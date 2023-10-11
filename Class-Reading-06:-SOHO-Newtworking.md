@@ -7,6 +7,7 @@ Below you will find reading materials and videos that support today’s topic an
 
 Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 
+
 What makes the Linksys WRT54GL famous?
 -Open source firmware
 
