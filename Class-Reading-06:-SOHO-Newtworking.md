@@ -1,7 +1,7 @@
 Readings: SOHO Networking
 Below you will find reading materials and videos that support today’s topic and the upcoming lecture.
 
-Reading
+**Reading**
 Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 
 What makes the Linksys WRT54GL famous?
@@ -12,7 +12,6 @@ Given it’s age, why do people continue to buy the Linksys WRT54GL?
 
 What does the “WRT54GL” stand for in the name?
 -WR= Wireless RouTer, 54= Mbps speed, G= 802.11g, and L= Linux
-
 
 What did Linksys sell before routers?
 -Home networking kits
@@ -33,4 +32,4 @@ Does the WRT54GL model still get updates from Linksys?
 -Yes
 
 
-## Things I want to know more about
+**Things I want to know more about**
