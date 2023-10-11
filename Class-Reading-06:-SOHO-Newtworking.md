@@ -1,4 +1,5 @@
-Readings: SOHO Networking
+# Readings: 
+SOHO Networking
 Below you will find reading materials and videos that support today’s topic and the upcoming lecture.
 
 **Reading**
@@ -32,4 +33,4 @@ Does the WRT54GL model still get updates from Linksys?
 -Yes
 
 
-**Things I want to know more about**
+### Things I want to know more about
