@@ -4,7 +4,7 @@ Case Study: [China’s Spy Chip](https://web.archive.org/web/20190330085155/http
 
 How is a hardware hack different than a software hack?
 
-- A hardware hack is modification of hardware (the physical components of a computer) that is not intended to be altered by a user; a software hack uses code, patches, software, etc. to gain access to a computer. 
+-A hardware hack is modification of hardware (the physical components of a computer) that is not intended to be altered by a user; a software hack uses code, patches, software, etc. to gain access to a computer. 
 
 What are the two ways for spies to alter a computer’s hardware?
 
