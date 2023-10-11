@@ -2,6 +2,8 @@
 
 Case Study: [China’s Spy Chip](https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
 
+This topic encompasses the ideas behind hardware, software, and how computers are actually ran and controlled. Computers are essentially a bunch of chips and hardware interfaces that speak to each other and the outside world. 
+
 **How is a hardware hack different than a software hack?**
 
 -A hardware hack is modification of hardware (the physical components of a computer) that is not intended to be altered by a user; a software hack uses code, patches, software, etc. to gain access to a computer. 
