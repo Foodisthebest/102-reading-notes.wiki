@@ -4,19 +4,19 @@ Case Study: [China’s Spy Chip](https://web.archive.org/web/20190330085155/http
 
 How is a hardware hack different than a software hack?
 
-- A hardware hack is modification of hardware (the physical components of a computer) never intended for user intervention; a software hack  
+- A hardware hack is modification of hardware (the physical components of a computer) that is not intended to be altered by a user; a software hack uses code, patches, software, etc. to gain access to a computer. 
 
 What are the two ways for spies to alter a computer’s hardware?
 
--
+-One method is *interdiction*, where a device is **manipulated while in transit** from manufacturers to consumers; the second is *seeding*, where devices are manipulated **while at the factory**. 
 
 Explain how the hack worked.
 
--
+-The chips were implanted on devices told devices to communicate with anonymous computers over the internet; these computers were loaded with complex codes that would be accepted because the chips prepared infected devices to accept the new code. Implanted chips were connected to something called the "baseboard management controller", which is another chip that allows remote access to a device's code.
 
 How were investigators able to trace the chips back to the source?
 
--
+-By following Supermicro's supply chain in reverse.
 
 **Additional Resources**
 
