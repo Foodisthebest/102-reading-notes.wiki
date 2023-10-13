@@ -21,24 +21,15 @@ Below you will find some reading materials and videos that support today’s top
 * Using the Power User menu, done by pressing the WIN key and the X key together
 
 **What are some of the most commonly used commands?**
-<html>
-<body>
-<!--StartFragment-->
+ 
+==At== Lets you schedule apps or other commands to run at a specific date and time
 
-\| Syntax \| Description \|\| ----------- \| ----------- \|\| Header \| Title \|\| Paragraph \| At: Lets you schedule apps or other commands to run at a specific date and time
+==Msiexec== Starts Windows Installer, an app that helps you properly install software
 
-Msiexec: Starts Windows Installer, an app that helps you properly install software
+==Taskkill== Ends a program or process that you specify
 
-Taskkill: Ends a program or process that you specify
+==Tasklist== Shows you every app, service, and process currently running on your computer
 
-Tasklist: Shows you every app, service, and process currently running on your computer
- \|
---
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 * Managing apps:
 
