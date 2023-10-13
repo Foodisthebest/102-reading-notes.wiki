@@ -34,5 +34,14 @@ What is SFTP?
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 What is Windows Remote Desktop Connection?
+-A tool that allows you to connect remotely to a PC/server over the internet or local network; allows full access to the device's software and tools.
+
 What is RDP?
+
+-Stands for "Remote Desktop Protocol"; allows remote users to see and control Windows on a device remotely, exactly as if you were using the PC/device itself.
+
 What is the RDP port number?
+
+-3389
+
+### Things I want To Know More About
