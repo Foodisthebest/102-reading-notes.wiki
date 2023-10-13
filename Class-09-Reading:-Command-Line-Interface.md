@@ -24,11 +24,8 @@ Below you will find some reading materials and videos that support today’s top
 * Managing apps:
 
 At: Lets you schedule apps or other commands to run at a specific date and time
-
 Msiexec: Starts Windows Installer, an app that helps you properly install software
-
 Taskkill: Ends a program or process that you specify
-
 Tasklist: Shows you every app, service, and process currently running on your computer
 
 * Editing files:
