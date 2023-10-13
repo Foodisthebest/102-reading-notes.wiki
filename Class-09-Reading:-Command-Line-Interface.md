@@ -6,7 +6,7 @@ Below you will find some reading materials and videos that support today’s top
 
 Reading
 
-[Command Prompt: What it is and how to use it] (https://www.lifewire.com/command-prompt-2625840)
+[Command Prompt: What it is and how to use it](https://www.lifewire.com/command-prompt-2625840)
 
 What is the Command Prompt?
 
