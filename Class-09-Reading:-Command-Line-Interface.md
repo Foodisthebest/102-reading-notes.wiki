@@ -30,6 +30,7 @@ Msiexec: Starts Windows Installer, an app that helps you properly install softwa
 Taskkill: Ends a program or process that you specify
 
 Tasklist: Shows you every app, service, and process currently running on your computer
+
 *Editing files:
 
 Assoc: Lets you change which programs are used to open different types of files
@@ -41,6 +42,7 @@ Print: Sends a specified text file to a specified printer
 Recover: Scans a specified disk and retrieves all the readable data on it — great for recovering files from corrupted hard drives
 Robocopy: Lets you copy files, folders, and more from one location to another
 Tree: Shows you the folder structure for a specified drive or location
+
 *Managing Windows OS
 
 Chdir: Tells you the name of the directory you're currently working from, and lets you change it
