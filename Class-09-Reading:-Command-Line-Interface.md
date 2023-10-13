@@ -99,12 +99,16 @@ Below you will find some reading materials and videos that support today’s top
 
 -An app that can load other command line applications (like Command Prompt) or shells (like Power Shell); it has tabs just like an internet browser! By default, the command line apps supported and loaded into Windows Terminal are: 
 *Command Prompt
+
 *PowerShell
+
 *Azure Cloud Shell Connector
+
 *SSH (Secure Shell)
+
 *WSL (Windows Subsystem for Linux)
 
-###References
+### References
 
 https://www.businessinsider.com/guides/tech/command-prompt-commands?op=1
 
