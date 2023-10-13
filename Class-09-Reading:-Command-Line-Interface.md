@@ -15,10 +15,10 @@ Below you will find some reading materials and videos that support today’s top
 **How do I access the Command Prompt?**
 
 -Through several ways: 
-*The shortcut through the start menu
-*Typing "cmd" in the Windows search bar
-*Opening it through it's actual location at C:\Windows\system32\cmd.exe or
-*Using the Power User menu, done by pressing the WIN key and the X key together
+* The shortcut through the start menu
+* Typing "cmd" in the Windows search bar
+* Opening it through it's actual location at C:\Windows\system32\cmd.exe or
+* Using the Power User menu, done by pressing the WIN key and the X key together
 
 **What are some of the most commonly used commands?**
 
