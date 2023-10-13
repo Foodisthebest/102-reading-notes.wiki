@@ -21,8 +21,21 @@ Below you will find some reading materials and videos that support today’s top
 * Using the Power User menu, done by pressing the WIN key and the X key together
 
 **What are some of the most commonly used commands?**
+* For managing apps:
+<html>
+<body>
+<!--StartFragment-->
 
+Command | What it does
+-- | --
+At | Lets you schedule apps or other commands to run at a specific date and time
+Msiexec | Starts Windows Installer, an app that helps you properly install software
+Taskkill | Ends a program or process that you specify
+Tasklist | Shows you every app, service, and process currently running on your computer
 
+<!--EndFragment-->
+</body>
+</html>
 **What is Windows Power Shell?**
 
 **What is Windows Terminal?**
