@@ -4,7 +4,7 @@ Command Line Interface
 
 Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
 
-Reading
+## Reading
 
 [Command Prompt: What it is and how to use it](https://www.lifewire.com/command-prompt-2625840)
 
