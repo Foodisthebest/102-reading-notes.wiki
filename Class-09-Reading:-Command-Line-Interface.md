@@ -10,14 +10,22 @@ Reading
 
 What is the Command Prompt?
 
--A command _line interpreter_ (a program where you enter commands and then executes those commands to your OS) application; allows you to automate tasks through scripts/batch files and gives access to more advanced functions such as troubleshooting your OS or 
-
-
-Command Prompt is a [command line interpreter](https://www.lifewire.com/what-is-a-command-line-interpreter-2625827) application available in most Windows [operating systems](https://www.lifewire.com/operating-systems-2625912). It's used to execute entered [commands](https://www.lifewire.com/what-is-a-command-2625828). Most of those commands automate tasks via scripts and [batch files](https://www.lifewire.com/bat-file-2619796), perform advanced administrative functions, and troubleshoot or solve certain kinds of Windows issues.
+-A command _line interpreter_ (a program where you enter commands and then executes those commands to your OS) application; allows you to automate tasks through scripts/batch files and gives access to more advanced functions such as troubleshooting your OS. Basically offers a more granular way to control your OS.
 
 How do I access the Command Prompt?
 
+-Through several ways: 
+
+*The shortcut through the start menu
+
+*Typing "cmd" in the Windows search bar
+
+*Opening it through it's actual location at C:\Windows\system32\cmd.exe or
+
+*Using the Power User menu, done by pressing the WIN key and the X key together
+
 What are some of the most commonly used commands?
+
 
 What is Windows Power Shell?
 
