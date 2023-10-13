@@ -3,6 +3,7 @@
 Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
 
 **Reading**
+
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 
 What is the Secure Shell (SSH) Protocol?
