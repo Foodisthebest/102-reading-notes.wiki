@@ -31,7 +31,7 @@ Taskkill: Ends a program or process that you specify
 
 Tasklist: Shows you every app, service, and process currently running on your computer
 
-*Editing files:
+* Editing files:
 
 Assoc: Lets you change which programs are used to open different types of files
 Comp: Compares two or more files, or sets of files
@@ -43,7 +43,7 @@ Recover: Scans a specified disk and retrieves all the readable data on it — gr
 Robocopy: Lets you copy files, folders, and more from one location to another
 Tree: Shows you the folder structure for a specified drive or location
 
-*Managing Windows OS
+* Managing Windows OS
 
 Chdir: Tells you the name of the directory you're currently working from, and lets you change it
 Chkdsk:	Scans your hard drive for errors and tries to fix them
@@ -58,7 +58,8 @@ Sfc: Scans, verifies, and replaces important Windows system files
 Shutdown: Lets you shut down or restart your computer
 Ver: Shows the current Windows version number
 Vol: Tells you the volume label and serial number of a specified hard drive
-*Misc
+
+* Misc
 
 Clip: Automatically copies the output of any command to the clipboard
 Cls: Resets the Command Prompt and clears all the text
