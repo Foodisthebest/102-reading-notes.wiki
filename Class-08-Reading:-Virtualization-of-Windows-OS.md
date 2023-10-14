@@ -37,3 +37,5 @@ Mounting an ISO file is usually as simple as opening the file with something cal
 https://support.microsoft.com/en-us/windows/create-an-iso-file-for-windows-10-38547366-1dcb-7afd-1726-9eb222d72705
 
 https://www.lifewire.com/iso-file-2625923
+
+## Things I Want to Know More About
