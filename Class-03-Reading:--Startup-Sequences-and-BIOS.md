@@ -8,7 +8,11 @@ Below you will find some reading materials and videos that support today’s top
 
 What is the BIOS?
 
+-Stands for _Basic Input/Output System_. It's what's called _firmware_, (software embedded in hardware) and exists on the motherboard. Responsible for initializing and configuring hardware during the booting process so that they work properly together so the computer can run. UEFI (Unified Extensible Firmware Interface) is replacing BIOS because it's more a flexible and advanced interface, but it still has the same purpose as BIOS. The BIOS also runs initial diagnostic tests called POST (Power On Self Test), and initializes the hardware during the booting process. 
+
 Use analogies from your previous background to explain what happens during the booting process?
+
+-
 
 What is the “Power On Self Test”?
 
