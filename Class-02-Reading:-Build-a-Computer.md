@@ -43,6 +43,18 @@ Video - [YouTube Robeytech - How to Build a PC](https://www.youtube.com/watch?v=
 
 Infographic - [pcbuildadvisor.com - How to build a computer](https://www.pcbuildadvisor.com/how-to-build-a-computer-step-by-step-infographic/)
 
+
+## References
+
+https://www.lifewire.com/how-fast-does-your-pc-need-to-be-832310
+
+https://www.lifewire.com/what-is-a-chipset-on-a-motherboard-5185658
+
+https://www.wikihow.com/Build-a-Computer
+
+https://www.cgdirector.com/cpu-motherboard-compatibility/
+
+
 ### Things I Want to Know More About
 
 -Difference between CPU cores and CPU itself
