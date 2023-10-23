@@ -31,4 +31,8 @@ What are the commands to change directories, list the file’s contents and rena
 
 What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
 
+-**Absolute** path is a path to a file that starts from the root directory, i.e. the parent file. Example: home/milkshake/milkshakepics.jpeg. **Relative** path is a path to a file that is indirect and relative to the working directory (i.e. the file/program that the system is currently using or that you're working in). Example: current directory is /home/Doom 3, you want to move to access the file Doom3mods.ps, use the relative path of "./myDoom3files.txt". The "." at the beginning of the path means that the file is in the current directory.
+
 Explain what Linux is, using anything except English.
+
+-Linux is an open-source OS based on the Linux kernel (kernel= the software that is loaded up when your computer boots up). It's well regarded for its stability, security, and flexibility in how you want to use or customize your OS. 
