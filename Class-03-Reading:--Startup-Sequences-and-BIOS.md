@@ -12,13 +12,18 @@ What is the BIOS?
 
 Use analogies from your previous background to explain what happens during the booting process?
 
--
+-During the booting process, the sergeant major (you) turns on the computer and the gunny (CMOS) gives the order for the sergeants to tell their subordinates (corporals and below) to perform the diagnostics on hardware so that the computer can initialize and start up.
 
 What is the “Power On Self Test”?
 
+-An initial diagnostic test that is ran when you power on the computer. It initializes the hardware in your CPU and makes sure all connected apps and software can start up properly, along with our OS.
+
 What is the CMOS?
 
+-Stands for "Complementary Metal-Oxide Semiconductor", basically a small chip that stores all the important information about your PC such as time and date and BIOS information such as overclocking settings.
+
 What is the CMOS battery?
+- The CMOS battery is the circle battery on the motherboard that powers the CMOS chip. It does not store the information on the chip.
 
 ## Additional Resources
 
